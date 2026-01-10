@@ -234,3 +234,90 @@ nav li a {
     height: 28px;
     object-fit: contain;
 }
+
+.brain-section{
+    padding-bottom: 44px;
+    gap: 44px;
+    
+}
+
+.brain-content{
+    padding: 120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+}
+
+.brain-img img{
+    width: 600px;
+    height: 600px;
+
+}
+
+.about-brain{
+    padding-top: 102px;
+    padding-bottom: 102px;
+}
+
+.about-brain p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #30B868;
+}
+
+.about-brain .info{
+    font-size: 16px;
+    line-height: 20px;
+    padding-bottom: 40px;
+    color: #627382;
+
+}
+.about-brain h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+    margin-bottom: 16px;
+
+}
+.img-1{
+    width: 20px;
+    height: 20px;
+}
+
+.brain-manu p{
+    padding: 6px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #001931;
+}
+
+.about-section{
+   padding: 2px 120px 120px 120px;
+   background-color: #FFFFFF;
+
+
+}
+.about-content{
+    padding: 80px 40px;
+    margin: 0 auto;
+    background-color: #F7F6F2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.about-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #001931;
+    padding-bottom: 16px;
+
+}
+
+
+
