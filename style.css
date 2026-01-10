@@ -110,7 +110,7 @@ nav li a {
     margin: 0 auto;
 }
 
-#banner .btn-1 {
+ .btn-1 {
     background-color: #30B868;
     display: flex;
     justify-content: center;
@@ -318,6 +318,22 @@ nav li a {
     padding-bottom: 16px;
 
 }
+
+.about-content .emon{
+    color: #627382;
+    font-size: 16px;
+    text-align: center;
+    padding-bottom: 24px;
+    
+}
+.about-content p{
+    font-size: 16px;
+    line-height: 20px;
+    padding-top: 16px;
+    padding-bottom:80px;
+}
+
+
 
 
 
