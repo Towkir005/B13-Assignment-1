@@ -110,7 +110,7 @@ nav li a {
     margin: 0 auto;
 }
 
- .btn-1 {
+.btn-1 {
     background-color: #30B868;
     display: flex;
     justify-content: center;
@@ -208,12 +208,12 @@ nav li a {
     box-shadow: 0 6px 50px 0 #00000011;
 }
 
-.manu-box h1{
+.manu-box h1 {
     font-size: 24px;
     margin-bottom: 16px;
 }
 
-.manu-box p{
+.manu-box p {
     font-size: 16px;
     line-height: 20px;
     padding-bottom: 68px;
@@ -235,13 +235,13 @@ nav li a {
     object-fit: contain;
 }
 
-.brain-section{
+.brain-section {
     padding-bottom: 44px;
     gap: 44px;
-    
+
 }
 
-.brain-content{
+.brain-content {
     padding: 120px;
     margin: 0 auto;
     display: flex;
@@ -250,43 +250,45 @@ nav li a {
     gap: 60px;
 }
 
-.brain-img img{
+.brain-img img {
     width: 600px;
     height: 600px;
 
 }
 
-.about-brain{
+.about-brain {
     padding-top: 102px;
     padding-bottom: 102px;
 }
 
-.about-brain p{
+.about-brain p {
     font-size: 16px;
     line-height: 20px;
     color: #30B868;
 }
 
-.about-brain .info{
+.about-brain .info {
     font-size: 16px;
     line-height: 20px;
     padding-bottom: 40px;
     color: #627382;
 
 }
-.about-brain h1{
+
+.about-brain h1 {
     font-size: 48px;
     font-weight: bold;
     color: #001931;
     margin-bottom: 16px;
 
 }
-.img-1{
+
+.img-1 {
     width: 20px;
     height: 20px;
 }
 
-.brain-manu p{
+.brain-manu p {
     padding: 6px;
     font-size: 16px;
     display: flex;
@@ -295,13 +297,14 @@ nav li a {
     color: #001931;
 }
 
-.about-section{
-   padding: 2px 120px 120px 120px;
-   background-color: #FFFFFF;
+.about-section {
+    padding: 2px 120px 120px 120px;
+    background-color: #FFFFFF;
 
 
 }
-.about-content{
+
+.about-content {
     padding: 80px 40px;
     margin: 0 auto;
     background-color: #F7F6F2;
@@ -311,7 +314,7 @@ nav li a {
 
 }
 
-.about-content h1{
+.about-content h1 {
     font-size: 40px;
     font-weight: bold;
     color: #001931;
@@ -319,21 +322,53 @@ nav li a {
 
 }
 
-.about-content .emon{
+.about-content .emon {
     color: #627382;
     font-size: 16px;
     text-align: center;
     padding-bottom: 24px;
-    
+
 }
-.about-content p{
+
+.about-content p {
     font-size: 16px;
     line-height: 20px;
     padding-top: 16px;
-    padding-bottom:80px;
+    padding-bottom: 80px;
+}
+
+.footer-content {
+    background-color: #001931;
+    padding: 120px 120px 30px 120px;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-around;
 }
 
 
+.footer-section .link p {
+    font-size: 20px;
+    line-height: 28px;
+}
 
+.footer-section .link {
+    font-size: 20px;
+    color: #FFFFFF;
+    padding-bottom: 80px;
+}
 
+.footer-section .link a {
+    gap: 16px;
+}
 
+.copyright {
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    color: #FAFAFA;
+    font-size: 16px;
+    padding-top: 30px;
+    border-top: 1px solid #e5e7eb37;
+}
